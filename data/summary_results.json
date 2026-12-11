@@ -1,0 +1,109 @@
+{
+ "k": 5,
+ "table": [
+  {
+   "method": "bm25",
+   "summarizer": "lead",
+   "n": 22,
+   "P@5": 0.5272727272727272,
+   "words": 75.77272727272727,
+   "rel_cite": 0.5325757575757576,
+   "g1": 0.8331373578164676,
+   "g2": 0.5919769658101158,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  },
+  {
+   "method": "bm25",
+   "summarizer": "extractive",
+   "n": 22,
+   "P@5": 0.5272727272727272,
+   "words": 94.5909090909091,
+   "rel_cite": 0.556060606060606,
+   "g1": 0.8706473786448187,
+   "g2": 0.6404239754695876,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  },
+  {
+   "method": "tfidf",
+   "summarizer": "lead",
+   "n": 22,
+   "P@5": 0.36363636363636365,
+   "words": 74.0909090909091,
+   "rel_cite": 0.3704545454545455,
+   "g1": 0.7969307394990025,
+   "g2": 0.47149825618748975,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  },
+  {
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "n": 22,
+   "P@5": 0.36363636363636365,
+   "words": 94.36363636363636,
+   "rel_cite": 0.43409090909090914,
+   "g1": 0.8518390731539774,
+   "g2": 0.5698290857560288,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  },
+  {
+   "method": "boolean",
+   "summarizer": "lead",
+   "n": 22,
+   "P@5": 0.045454545454545456,
+   "words": 87.0,
+   "rel_cite": 0.045454545454545456,
+   "g1": 0.5893230670507597,
+   "g2": 0.16578873992325585,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  },
+  {
+   "method": "boolean",
+   "summarizer": "extractive",
+   "n": 22,
+   "P@5": 0.045454545454545456,
+   "words": 95.54545454545455,
+   "rel_cite": 0.0606060606060606,
+   "g1": 0.6382143186585135,
+   "g2": 0.20173212698265555,
+   "support": 1.0,
+   "flagged": 0.0,
+   "gap_notes": 0
+  }
+ ],
+ "paired_g1": {
+  "lead": {
+   "bm25_vs_tfidf": {
+    "wins": 15,
+    "ties": 4,
+    "losses": 3
+   },
+   "bm25_vs_boolean": {
+    "wins": 22,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "extractive": {
+   "bm25_vs_tfidf": {
+    "wins": 10,
+    "ties": 5,
+    "losses": 7
+   },
+   "bm25_vs_boolean": {
+    "wins": 22,
+    "ties": 0,
+    "losses": 0
+   }
+  }
+ }
+}
