@@ -1,0 +1,5 @@
+# Install with:  pip install -r requirements.txt   (Windows: py -m pip install -r requirements.txt)
+# Indexing, ranking and evaluation use only the Python standard library.
+requests>=2.31          # data_collection/scrape.py (downloading pages)
+beautifulsoup4>=4.12    # data_collection/scrape.py, links.py (parsing HTML)
+google-genai            # summarization/rag.py (Gemini RAG summaries); needs a recent version: pip install -U google-genai

@@ -1,3 +1,9 @@
+"""Download the Wikivoyage pages, clean them and split them into chunks -> data/corpus.json.
+
+Run from the project root:  python -m data_collection.scrape
+Pages are cached in data/raw_pages/ (not in git), so a re-run makes no web requests
+for pages already downloaded and rebuilds the same corpus.
+"""
 import json, re, time, random, os, hashlib
 import requests
 from bs4 import BeautifulSoup
@@ -42,7 +48,8 @@ urls = [
     "https://en.wikivoyage.org/wiki/Bangkok_to_Ho_Chi_Minh_City_overland",
 ]
 
-CACHE_DIR = "raw_pages"
+CACHE_DIR = os.path.join("data", "raw_pages")    # run from the project root
+CORPUS = os.path.join("data", "corpus.json")
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
@@ -199,7 +206,7 @@ def main():
     if not corpus:
         raise SystemExit("No chunks were created. Check fetch_page and clean_items.")
 
-    with open("corpus.json", "w", encoding="utf-8") as f:
+    with open(CORPUS, "w", encoding="utf-8") as f:
         json.dump(corpus, f, ensure_ascii=False, indent=2)
 
     lengths = [len(c["text"].split()) for c in corpus.values()]
