@@ -1,0 +1,56 @@
+{
+ "e7623c3fa809c7701b5a7104497ef20ef6c31089": {
+  "query": "ferry to Koh Rong island",
+  "chunk_ids": [
+   "sihanoukville_22",
+   "koh_rong_03",
+   "koh_rong_04",
+   "sihanoukville_19",
+   "koh_rong_01"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Ferries run from Sihanoukville to Koh Rong, arriving at destinations such as Koh Tuich, with operators including GTVC, Buva Sea, and Island Speed Ferry Cambodia [1][2]. Round-trip tickets cost US$25 [4], while another listing also prices the trip at US$25 [1]. Depending on the service, travel time takes around 30 minutes by speed ferry [4] or about 2 hours on slower boats [2][3]. Departures from Sihanoukville include daily GTVC sailings at 08:00, 11:00, 14:00, and 16:00 [1], alongside schedules listing departures at 08:00 and 13:30 [2][3]. Vessels feature basic wooden benches and toilets, and passengers must walk across a wooden plank to board [2][3].",
+  "usage": {
+   "initial_input_tokens": 1528,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1528
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1528,
+   "total_output_tokens": 193,
+   "total_thought_tokens": 2814,
+   "total_tokens": 4535,
+   "total_tool_use_tokens": 0
+  }
+ },
+ "a6ed08ebaa939a4597380f6487f8cae739aff513": {
+  "query": "how to get from Phnom Penh to Siem Reap by bus",
+  "chunk_ids": [
+   "bangkok_to_ho_chi_minh_city_overland_12",
+   "sihanoukville_05",
+   "siem_reap_04",
+   "phnom_penh_08",
+   "kratie_05"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Multiple bus companies operate daily services from Phnom Penh to Siem Reap along well-paved highways, offering both premium and economy air-conditioned coaches [3][4]. In Phnom Penh, buses depart from company offices situated west of the Central Market, north of the Night Market, or on Street 109, usually leaving in the morning or early afternoon [3][4]. You can book e-tickets via BookMeBus or Camboticket, or through guesthouses for a US$1–2 fee [3]. Upon arriving at Siem Reap's eastern bus station, a tuk-tuk into town costs US$2–3 [3]. The passages do not cover ticket prices or travel durations specifically from Phnom Penh to Siem Reap.",
+  "usage": {
+   "initial_input_tokens": 1484,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1484
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1484,
+   "total_output_tokens": 152,
+   "total_thought_tokens": 2664,
+   "total_tokens": 4300,
+   "total_tool_use_tokens": 0
+  }
+ }
+}
