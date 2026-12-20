@@ -1,0 +1,87 @@
+{
+ "1": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "method": "bm25",
+  "summarizer": "rag"
+ },
+ "2": {
+  "query": "motorbike rental",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "3": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "4": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "method": "boolean",
+  "summarizer": "rag"
+ },
+ "5": {
+  "query": "traditional Khmer food like amok",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "6": {
+  "query": "crossing the Thai border at Poipet",
+  "method": "boolean",
+  "summarizer": "rag"
+ },
+ "7": {
+  "query": "temples to see at Koh Ker",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "8": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "9": {
+  "query": "scams and safety tips for tourists",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "10": {
+  "query": "automobile transport between cities",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "11": {
+  "query": "crossing the Thai border at Poipet",
+  "method": "bm25",
+  "summarizer": "rag"
+ },
+ "12": {
+  "query": "Angkor pass ticket price",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "13": {
+  "query": "temples to see at Koh Ker",
+  "method": "bm25",
+  "summarizer": "rag"
+ },
+ "14": {
+  "query": "crossing the Thai border at Poipet",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "15": {
+  "query": "wildlife and Irrawaddy dolphins in Kratie",
+  "method": "bm25",
+  "summarizer": "extractive"
+ },
+ "16": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "method": "bm25",
+  "summarizer": "rag"
+ },
+ "17": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "method": "boolean",
+  "summarizer": "rag"
+ }
+}
