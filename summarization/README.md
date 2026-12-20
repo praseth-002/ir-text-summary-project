@@ -101,6 +101,8 @@ The evaluation uses no hand-written reference summaries. It has two parts:
    - Each grader fills in their own copy, for example `human_check_norakjed.csv`. `py -m summarization.run_eval --score-human data/human_check_a.csv data/human_check_b.csv` averages the scores per system over all the copies. With no file names, it scores `data/human_check.csv`.
    - If the sheet already has scores in it, `--human-sheet` won't overwrite it.
 
+> **Note from Evaluation (2026-12-19):** the table below was computed with the earlier rule-based labels. With the reviewed labels, BM25 + extractive now has rel_cite 0.711 and g1 0.915, and Boolean + extractive has 0.045 and 0.640. The ordering BM25 > TF-IDF > Boolean is unchanged. For the current numbers, ROUGE against reference summaries and the significance tests, see [`evaluation/RESULTS.md`](../evaluation/RESULTS.md).
+
 ## Results so far (baselines, k = 5)
 
 | Retriever | Summarizer | P@5 of input | words | rel_cite | g1 | g2 | support | flagged |

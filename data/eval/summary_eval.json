@@ -1,0 +1,1254 @@
+{
+ "n_references": 10,
+ "summarizers_present": [
+  "extractive",
+  "lead",
+  "rag"
+ ],
+ "rouge": [
+  {
+   "method": "bm25",
+   "summarizer": "lead",
+   "n": 10,
+   "rouge1_f": 0.3333369749644005,
+   "rouge2_f": 0.09219042025598308,
+   "rougeL_f": 0.18010152393935414,
+   "rouge1_p": 0.35245935439660975,
+   "rouge1_r": 0.31993244783222996
+  },
+  {
+   "method": "bm25",
+   "summarizer": "extractive",
+   "n": 10,
+   "rouge1_f": 0.41025713313058176,
+   "rouge2_f": 0.12522884202409953,
+   "rougeL_f": 0.2184941678306435,
+   "rouge1_p": 0.38630807491154906,
+   "rouge1_r": 0.4411150738095751
+  },
+  {
+   "method": "bm25",
+   "summarizer": "rag",
+   "n": 6,
+   "rouge1_f": 0.46567584959266733,
+   "rouge2_f": 0.1765800733761658,
+   "rougeL_f": 0.28137209086135107,
+   "rouge1_p": 0.4359769873168324,
+   "rouge1_r": 0.5028075676257789
+  },
+  {
+   "method": "tfidf",
+   "summarizer": "lead",
+   "n": 10,
+   "rouge1_f": 0.32575062158148727,
+   "rouge2_f": 0.07071402976870159,
+   "rougeL_f": 0.16936752290585172,
+   "rouge1_p": 0.3605485495042105,
+   "rouge1_r": 0.30299529591808216
+  },
+  {
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "n": 10,
+   "rouge1_f": 0.3973533055059847,
+   "rouge2_f": 0.10446628585941117,
+   "rougeL_f": 0.2058890723145202,
+   "rouge1_p": 0.3738205338390982,
+   "rouge1_r": 0.42892030427048394
+  },
+  {
+   "method": "tfidf",
+   "summarizer": "rag",
+   "n": 6,
+   "rouge1_f": 0.43959749124451514,
+   "rouge2_f": 0.1513677715631149,
+   "rougeL_f": 0.2462151555023322,
+   "rouge1_p": 0.42476350500128346,
+   "rouge1_r": 0.46670378216833197
+  },
+  {
+   "method": "boolean",
+   "summarizer": "lead",
+   "n": 10,
+   "rouge1_f": 0.2107275944160461,
+   "rouge2_f": 0.015400080294484387,
+   "rougeL_f": 0.12120629121868567,
+   "rouge1_p": 0.20673562752285485,
+   "rouge1_r": 0.21705114189475525
+  },
+  {
+   "method": "boolean",
+   "summarizer": "extractive",
+   "n": 10,
+   "rouge1_f": 0.23879301089896918,
+   "rouge2_f": 0.023262752880115523,
+   "rougeL_f": 0.13128541693613127,
+   "rouge1_p": 0.22721336770536632,
+   "rouge1_r": 0.2529848608362852
+  },
+  {
+   "method": "boolean",
+   "summarizer": "rag",
+   "n": 5,
+   "rouge1_f": 0.07827061665452398,
+   "rouge2_f": 0.008839779005524863,
+   "rougeL_f": 0.04985531610807588,
+   "rouge1_p": 0.1577319587628866,
+   "rouge1_r": 0.0744608679237021
+  }
+ ],
+ "rouge_per_query": [
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3119266055045871,
+   "rouge2_f": 0.046296296296296294,
+   "rougeL_f": 0.16513761467889906,
+   "rouge1_r": 0.3177570093457944,
+   "rouge1_p": 0.3063063063063063
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.3663366336633663,
+   "rouge2_f": 0.09,
+   "rougeL_f": 0.22772277227722773,
+   "rouge1_r": 0.34579439252336447,
+   "rouge1_p": 0.3894736842105263
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.36279069767441857,
+   "rouge2_f": 0.12206572769953052,
+   "rougeL_f": 0.25116279069767444,
+   "rouge1_r": 0.3644859813084112,
+   "rouge1_p": 0.3611111111111111
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.32298136645962733,
+   "rouge2_f": 0.05031446540880503,
+   "rougeL_f": 0.1739130434782609,
+   "rouge1_r": 0.24299065420560748,
+   "rouge1_p": 0.48148148148148145
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.3653846153846154,
+   "rouge2_f": 0.048543689320388356,
+   "rougeL_f": 0.19230769230769232,
+   "rouge1_r": 0.35514018691588783,
+   "rouge1_p": 0.37623762376237624
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.4020618556701031,
+   "rouge2_f": 0.08333333333333333,
+   "rougeL_f": 0.1958762886597938,
+   "rouge1_r": 0.3644859813084112,
+   "rouge1_p": 0.4482758620689655
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.21153846153846154,
+   "rouge2_f": 0.038834951456310676,
+   "rougeL_f": 0.125,
+   "rouge1_r": 0.205607476635514,
+   "rouge1_p": 0.21782178217821782
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.19230769230769232,
+   "rouge2_f": 0.038834951456310676,
+   "rougeL_f": 0.125,
+   "rouge1_r": 0.18691588785046728,
+   "rouge1_p": 0.19801980198019803
+  },
+  {
+   "query": "how to get from Phnom Penh to Siem Reap by bus",
+   "method": "boolean",
+   "summarizer": "rag",
+   "rouge1_f": 0.017391304347826087,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.017391304347826087,
+   "rouge1_r": 0.009345794392523364,
+   "rouge1_p": 0.125
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3953488372093023,
+   "rouge2_f": 0.15294117647058825,
+   "rougeL_f": 0.19767441860465115,
+   "rouge1_r": 0.38636363636363635,
+   "rouge1_p": 0.40476190476190477
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.4248704663212435,
+   "rouge2_f": 0.17801047120418848,
+   "rougeL_f": 0.18652849740932645,
+   "rouge1_r": 0.4659090909090909,
+   "rouge1_p": 0.3904761904761905
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.5130890052356021,
+   "rouge2_f": 0.253968253968254,
+   "rougeL_f": 0.3141361256544502,
+   "rouge1_r": 0.5568181818181818,
+   "rouge1_p": 0.47572815533980584
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.345679012345679,
+   "rouge2_f": 0.075,
+   "rougeL_f": 0.19753086419753088,
+   "rouge1_r": 0.3181818181818182,
+   "rouge1_p": 0.3783783783783784
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.41304347826086957,
+   "rouge2_f": 0.13186813186813187,
+   "rougeL_f": 0.20652173913043478,
+   "rouge1_r": 0.4318181818181818,
+   "rouge1_p": 0.3958333333333333
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.47398843930635837,
+   "rouge2_f": 0.2222222222222222,
+   "rougeL_f": 0.26589595375722536,
+   "rouge1_r": 0.4659090909090909,
+   "rouge1_p": 0.4823529411764706
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.25287356321839083,
+   "rouge2_f": 0.046511627906976744,
+   "rougeL_f": 0.16091954022988506,
+   "rouge1_r": 0.25,
+   "rouge1_p": 0.2558139534883721
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.29629629629629634,
+   "rouge2_f": 0.03208556149732621,
+   "rougeL_f": 0.14814814814814817,
+   "rouge1_r": 0.3181818181818182,
+   "rouge1_p": 0.27722772277227725
+  },
+  {
+   "query": "boat trip between Siem Reap and Battambang",
+   "method": "boolean",
+   "summarizer": "rag",
+   "rouge1_f": 0.020833333333333336,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.020833333333333336,
+   "rouge1_r": 0.011363636363636364,
+   "rouge1_p": 0.125
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3790849673202614,
+   "rouge2_f": 0.17218543046357615,
+   "rougeL_f": 0.16993464052287582,
+   "rouge1_r": 0.3918918918918919,
+   "rouge1_p": 0.3670886075949367
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.4431818181818181,
+   "rouge2_f": 0.16091954022988508,
+   "rougeL_f": 0.19318181818181818,
+   "rouge1_r": 0.527027027027027,
+   "rouge1_p": 0.38235294117647056
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.6000000000000001,
+   "rouge2_f": 0.2738095238095238,
+   "rougeL_f": 0.43529411764705883,
+   "rouge1_r": 0.6891891891891891,
+   "rouge1_p": 0.53125
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.3401360544217687,
+   "rouge2_f": 0.027586206896551724,
+   "rougeL_f": 0.1360544217687075,
+   "rouge1_r": 0.33783783783783783,
+   "rouge1_p": 0.3424657534246575
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.3384615384615385,
+   "rouge2_f": 0.05181347150259068,
+   "rougeL_f": 0.1641025641025641,
+   "rouge1_r": 0.44594594594594594,
+   "rouge1_p": 0.2727272727272727
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.4262295081967213,
+   "rouge2_f": 0.17679558011049723,
+   "rougeL_f": 0.22950819672131148,
+   "rouge1_r": 0.527027027027027,
+   "rouge1_p": 0.3577981651376147
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.1797752808988764,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.10112359550561797,
+   "rouge1_r": 0.21621621621621623,
+   "rouge1_p": 0.15384615384615385
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.25142857142857145,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.10285714285714286,
+   "rouge1_r": 0.2972972972972973,
+   "rouge1_p": 0.21782178217821782
+  },
+  {
+   "query": "taxi from Phnom Penh to Kampot",
+   "method": "boolean",
+   "summarizer": "rag",
+   "rouge1_f": 0.024390243902439025,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.024390243902439025,
+   "rouge1_r": 0.013513513513513514,
+   "rouge1_p": 0.125
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3037974683544304,
+   "rouge2_f": 0.06410256410256411,
+   "rougeL_f": 0.16455696202531647,
+   "rouge1_r": 0.3,
+   "rouge1_p": 0.3076923076923077
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.40659340659340665,
+   "rouge2_f": 0.08888888888888888,
+   "rougeL_f": 0.1758241758241758,
+   "rouge1_r": 0.4625,
+   "rouge1_p": 0.3627450980392157
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.4216216216216216,
+   "rouge2_f": 0.06557377049180328,
+   "rougeL_f": 0.20540540540540542,
+   "rouge1_r": 0.4875,
+   "rouge1_p": 0.37142857142857144
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.34013605442176875,
+   "rouge2_f": 0.06896551724137932,
+   "rougeL_f": 0.14965986394557823,
+   "rouge1_r": 0.3125,
+   "rouge1_p": 0.373134328358209
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.431578947368421,
+   "rouge2_f": 0.09574468085106383,
+   "rougeL_f": 0.1789473684210526,
+   "rouge1_r": 0.5125,
+   "rouge1_p": 0.37272727272727274
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.3516483516483516,
+   "rouge2_f": 0.08888888888888888,
+   "rougeL_f": 0.15384615384615385,
+   "rouge1_r": 0.4,
+   "rouge1_p": 0.3137254901960784
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.17204301075268816,
+   "rouge2_f": 0.010869565217391306,
+   "rougeL_f": 0.12903225806451613,
+   "rouge1_r": 0.2,
+   "rouge1_p": 0.1509433962264151
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.2057142857142857,
+   "rouge2_f": 0.023121387283236993,
+   "rougeL_f": 0.11428571428571428,
+   "rouge1_r": 0.225,
+   "rouge1_p": 0.18947368421052632
+  },
+  {
+   "query": "ferry to Koh Rong island",
+   "method": "boolean",
+   "summarizer": "rag",
+   "rouge1_f": 0.022727272727272728,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.022727272727272728,
+   "rouge1_r": 0.0125,
+   "rouge1_p": 0.125
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.27932960893854747,
+   "rouge2_f": 0.022598870056497175,
+   "rougeL_f": 0.1564245810055866,
+   "rouge1_r": 0.29069767441860467,
+   "rouge1_p": 0.26881720430107525
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.47826086956521735,
+   "rouge2_f": 0.16483516483516483,
+   "rougeL_f": 0.29347826086956524,
+   "rouge1_r": 0.5116279069767442,
+   "rouge1_p": 0.4489795918367347
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.5222222222222221,
+   "rouge2_f": 0.23595505617977525,
+   "rougeL_f": 0.3111111111111111,
+   "rouge1_r": 0.5465116279069767,
+   "rouge1_p": 0.5
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.25555555555555554,
+   "rouge2_f": 0.011235955056179775,
+   "rougeL_f": 0.16666666666666666,
+   "rouge1_r": 0.26744186046511625,
+   "rouge1_p": 0.24468085106382978
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.47826086956521735,
+   "rouge2_f": 0.16483516483516483,
+   "rougeL_f": 0.28260869565217395,
+   "rouge1_r": 0.5116279069767442,
+   "rouge1_p": 0.4489795918367347
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.5454545454545454,
+   "rouge2_f": 0.23469387755102042,
+   "rougeL_f": 0.3737373737373737,
+   "rouge1_r": 0.627906976744186,
+   "rouge1_p": 0.48214285714285715
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.23404255319148937,
+   "rouge2_f": 0.02150537634408602,
+   "rougeL_f": 0.14893617021276598,
+   "rouge1_r": 0.2558139534883721,
+   "rouge1_p": 0.21568627450980393
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.29347826086956524,
+   "rouge2_f": 0.03296703296703297,
+   "rougeL_f": 0.17391304347826086,
+   "rouge1_r": 0.313953488372093,
+   "rouge1_p": 0.2755102040816326
+  },
+  {
+   "query": "visiting Angkor Wat at sunrise",
+   "method": "boolean",
+   "summarizer": "rag",
+   "rouge1_f": 0.30601092896174864,
+   "rouge2_f": 0.044198895027624314,
+   "rougeL_f": 0.1639344262295082,
+   "rouge1_r": 0.32558139534883723,
+   "rouge1_p": 0.28865979381443296
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3687150837988826,
+   "rouge2_f": 0.14689265536723164,
+   "rougeL_f": 0.2458100558659218,
+   "rouge1_r": 0.35106382978723405,
+   "rouge1_p": 0.38823529411764707
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.3560209424083769,
+   "rouge2_f": 0.05291005291005291,
+   "rougeL_f": 0.15706806282722513,
+   "rouge1_r": 0.3617021276595745,
+   "rouge1_p": 0.35051546391752575
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "bm25",
+   "summarizer": "rag",
+   "rouge1_f": 0.37433155080213903,
+   "rouge2_f": 0.10810810810810811,
+   "rougeL_f": 0.17112299465240643,
+   "rouge1_r": 0.3723404255319149,
+   "rouge1_p": 0.3763440860215054
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.3597883597883599,
+   "rouge2_f": 0.17112299465240643,
+   "rougeL_f": 0.2222222222222222,
+   "rouge1_r": 0.3617021276595745,
+   "rouge1_p": 0.35789473684210527
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.31088082901554404,
+   "rouge2_f": 0.07329842931937172,
+   "rougeL_f": 0.18652849740932642,
+   "rouge1_r": 0.3191489361702128,
+   "rouge1_p": 0.30303030303030304
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "tfidf",
+   "summarizer": "rag",
+   "rouge1_f": 0.43820224719101125,
+   "rouge2_f": 0.10227272727272728,
+   "rougeL_f": 0.25842696629213485,
+   "rouge1_r": 0.4148936170212766,
+   "rouge1_p": 0.4642857142857143
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.22459893048128343,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.13903743315508021,
+   "rouge1_r": 0.22340425531914893,
+   "rouge1_p": 0.22580645161290322
+  },
+  {
+   "query": "temples to see at Koh Ker",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.288659793814433,
+   "rouge2_f": 0.05208333333333333,
+   "rougeL_f": 0.16494845360824742,
+   "rouge1_r": 0.2978723404255319,
+   "rouge1_p": 0.28
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.3555555555555555,
+   "rouge2_f": 0.1348314606741573,
+   "rougeL_f": 0.2,
+   "rouge1_r": 0.34782608695652173,
+   "rouge1_p": 0.36363636363636365
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.38918918918918916,
+   "rouge2_f": 0.15300546448087432,
+   "rougeL_f": 0.22702702702702704,
+   "rouge1_r": 0.391304347826087,
+   "rouge1_p": 0.3870967741935484
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.34090909090909094,
+   "rouge2_f": 0.13793103448275862,
+   "rougeL_f": 0.15909090909090912,
+   "rouge1_r": 0.32608695652173914,
+   "rouge1_p": 0.35714285714285715
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.46632124352331605,
+   "rouge2_f": 0.15706806282722513,
+   "rougeL_f": 0.1865284974093264,
+   "rouge1_r": 0.4891304347826087,
+   "rouge1_p": 0.44554455445544555
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.22857142857142856,
+   "rouge2_f": 0.023121387283237,
+   "rougeL_f": 0.10285714285714287,
+   "rouge1_r": 0.21739130434782608,
+   "rouge1_p": 0.24096385542168675
+  },
+  {
+   "query": "wildlife and Irrawaddy dolphins in Kratie",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.2765957446808511,
+   "rouge2_f": 0.03225806451612903,
+   "rougeL_f": 0.1702127659574468,
+   "rouge1_r": 0.2826086956521739,
+   "rouge1_p": 0.2708333333333333
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.27199999999999996,
+   "rouge2_f": 0.048780487804878044,
+   "rougeL_f": 0.14400000000000002,
+   "rouge1_r": 0.22077922077922077,
+   "rouge1_p": 0.3541666666666667
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.2541436464088398,
+   "rouge2_f": 0.0335195530726257,
+   "rougeL_f": 0.12154696132596683,
+   "rouge1_r": 0.2987012987012987,
+   "rouge1_p": 0.22115384615384615
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.30075187969924816,
+   "rouge2_f": 0.045801526717557245,
+   "rougeL_f": 0.13533834586466165,
+   "rouge1_r": 0.2597402597402597,
+   "rouge1_p": 0.35714285714285715
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.2890173410404624,
+   "rouge2_f": 0.07017543859649122,
+   "rougeL_f": 0.18497109826589594,
+   "rouge1_r": 0.3246753246753247,
+   "rouge1_p": 0.2604166666666667
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.22077922077922077,
+   "rouge2_f": 0.013157894736842105,
+   "rougeL_f": 0.1038961038961039,
+   "rouge1_r": 0.22077922077922077,
+   "rouge1_p": 0.22077922077922077
+  },
+  {
+   "query": "cheap budget guesthouses in Kampot",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.17341040462427745,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.09248554913294797,
+   "rouge1_r": 0.19480519480519481,
+   "rouge1_p": 0.15625
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.29411764705882354,
+   "rouge2_f": 0.03571428571428572,
+   "rougeL_f": 0.16470588235294117,
+   "rouge1_r": 0.2631578947368421,
+   "rouge1_p": 0.3333333333333333
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.5673076923076923,
+   "rouge2_f": 0.2038834951456311,
+   "rougeL_f": 0.3942307692307692,
+   "rouge1_r": 0.6210526315789474,
+   "rouge1_p": 0.5221238938053098
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.27807486631016043,
+   "rouge2_f": 0.021621621621621623,
+   "rougeL_f": 0.16042780748663102,
+   "rouge1_r": 0.2736842105263158,
+   "rouge1_p": 0.2826086956521739
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.4639175257731959,
+   "rouge2_f": 0.125,
+   "rougeL_f": 0.26804123711340205,
+   "rouge1_r": 0.47368421052631576,
+   "rouge1_p": 0.45454545454545453
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.15228426395939088,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.09137055837563451,
+   "rouge1_r": 0.15789473684210525,
+   "rouge1_p": 0.14705882352941177
+  },
+  {
+   "query": "Angkor pass ticket price",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.15873015873015872,
+   "rouge2_f": 0.010695187165775402,
+   "rougeL_f": 0.10582010582010583,
+   "rouge1_r": 0.15789473684210525,
+   "rouge1_p": 0.1595744680851064
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "bm25",
+   "summarizer": "lead",
+   "rouge1_f": 0.37349397590361444,
+   "rouge2_f": 0.0975609756097561,
+   "rougeL_f": 0.19277108433734938,
+   "rouge1_r": 0.32978723404255317,
+   "rouge1_p": 0.4305555555555556
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "bm25",
+   "summarizer": "extractive",
+   "rouge1_f": 0.4166666666666667,
+   "rouge2_f": 0.12631578947368421,
+   "rougeL_f": 0.20833333333333334,
+   "rouge1_r": 0.425531914893617,
+   "rouge1_p": 0.40816326530612246
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "tfidf",
+   "summarizer": "lead",
+   "rouge1_f": 0.37349397590361444,
+   "rouge2_f": 0.0975609756097561,
+   "rougeL_f": 0.19277108433734938,
+   "rouge1_r": 0.32978723404255317,
+   "rouge1_p": 0.4305555555555556
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "tfidf",
+   "summarizer": "extractive",
+   "rouge1_f": 0.4166666666666667,
+   "rouge2_f": 0.12631578947368421,
+   "rougeL_f": 0.20833333333333334,
+   "rouge1_r": 0.425531914893617,
+   "rouge1_p": 0.40816326530612246
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "boolean",
+   "summarizer": "lead",
+   "rouge1_f": 0.23076923076923078,
+   "rouge2_f": 0.0,
+   "rougeL_f": 0.10989010989010989,
+   "rouge1_r": 0.22340425531914893,
+   "rouge1_p": 0.23863636363636365
+  },
+  {
+   "query": "vaccinations and health risks such as dengue and malaria",
+   "method": "boolean",
+   "summarizer": "extractive",
+   "rouge1_f": 0.25130890052356025,
+   "rouge2_f": 0.010582010582010581,
+   "rougeL_f": 0.11518324607329844,
+   "rouge1_r": 0.2553191489361702,
+   "rouge1_p": 0.24742268041237114
+  }
+ ],
+ "tests": [
+  {
+   "a": "bm25+lead",
+   "b": "tfidf+lead",
+   "metric": "g1",
+   "n": 22,
+   "mean_a": 0.8783343295397731,
+   "mean_b": 0.8348507496467057,
+   "wins": 16,
+   "ties": 2,
+   "losses": 4,
+   "p": 0.007399260073992601
+  },
+  {
+   "a": "bm25+lead",
+   "b": "tfidf+lead",
+   "metric": "rel_cite",
+   "n": 22,
+   "mean_a": 0.6318181818181817,
+   "mean_b": 0.4454545454545455,
+   "wins": 16,
+   "ties": 3,
+   "losses": 3,
+   "p": 0.0007999200079992001
+  },
+  {
+   "a": "bm25+lead",
+   "b": "boolean+lead",
+   "metric": "g1",
+   "n": 22,
+   "mean_a": 0.8783343295397731,
+   "mean_b": 0.5937494802193545,
+   "wins": 22,
+   "ties": 0,
+   "losses": 0,
+   "p": 9.999000099990002e-05
+  },
+  {
+   "a": "bm25+lead",
+   "b": "boolean+lead",
+   "metric": "rel_cite",
+   "n": 22,
+   "mean_a": 0.6318181818181817,
+   "mean_b": 0.02727272727272728,
+   "wins": 21,
+   "ties": 1,
+   "losses": 0,
+   "p": 9.999000099990002e-05
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "tfidf+extractive",
+   "metric": "g1",
+   "n": 22,
+   "mean_a": 0.9152949480795172,
+   "mean_b": 0.8722555820857102,
+   "wins": 12,
+   "ties": 5,
+   "losses": 5,
+   "p": 0.05449455054494551
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "tfidf+extractive",
+   "metric": "rel_cite",
+   "n": 22,
+   "mean_a": 0.7113636363636363,
+   "mean_b": 0.521969696969697,
+   "wins": 13,
+   "ties": 7,
+   "losses": 2,
+   "p": 0.0018998100189981002
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "boolean+extractive",
+   "metric": "g1",
+   "n": 22,
+   "mean_a": 0.9152949480795172,
+   "mean_b": 0.6402176629446562,
+   "wins": 22,
+   "ties": 0,
+   "losses": 0,
+   "p": 9.999000099990002e-05
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "boolean+extractive",
+   "metric": "rel_cite",
+   "n": 22,
+   "mean_a": 0.7113636363636363,
+   "mean_b": 0.045454545454545456,
+   "wins": 20,
+   "ties": 2,
+   "losses": 0,
+   "p": 9.999000099990002e-05
+  },
+  {
+   "a": "bm25+rag",
+   "b": "tfidf+rag",
+   "metric": "g1",
+   "n": 8,
+   "mean_a": 0.8653633527662958,
+   "mean_b": 0.8333997506619258,
+   "wins": 5,
+   "ties": 0,
+   "losses": 3,
+   "p": 0.48055194480551944
+  },
+  {
+   "a": "bm25+rag",
+   "b": "tfidf+rag",
+   "metric": "rel_cite",
+   "n": 8,
+   "mean_a": 0.8916666666666666,
+   "mean_b": 0.6791666666666667,
+   "wins": 3,
+   "ties": 5,
+   "losses": 0,
+   "p": 0.24537546245375463
+  },
+  {
+   "a": "bm25+rag",
+   "b": "boolean+rag",
+   "metric": "g1",
+   "n": 7,
+   "mean_a": 0.8783876105347528,
+   "mean_b": 0.42010309278350516,
+   "wins": 7,
+   "ties": 0,
+   "losses": 0,
+   "p": 0.015298470152984701
+  },
+  {
+   "a": "bm25+rag",
+   "b": "boolean+rag",
+   "metric": "rel_cite",
+   "n": 1,
+   "mean_a": 1.0,
+   "mean_b": 0.0,
+   "wins": 1,
+   "ties": 0,
+   "losses": 0,
+   "p": 1.0
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "bm25+lead",
+   "metric": "g1",
+   "n": 22,
+   "mean_a": 0.9152949480795172,
+   "mean_b": 0.8783343295397731,
+   "wins": 13,
+   "ties": 3,
+   "losses": 6,
+   "p": 0.16028397160283972
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "bm25+lead",
+   "metric": "rel_cite",
+   "n": 22,
+   "mean_a": 0.7113636363636363,
+   "mean_b": 0.6318181818181817,
+   "wins": 10,
+   "ties": 7,
+   "losses": 5,
+   "p": 0.09619038096190381
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "bm25+lead",
+   "metric": "support",
+   "n": 22,
+   "mean_a": 1.0,
+   "mean_b": 1.0,
+   "wins": 0,
+   "ties": 22,
+   "losses": 0,
+   "p": 1.0
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+extractive",
+   "metric": "g1",
+   "n": 8,
+   "mean_a": 0.8653633527662958,
+   "mean_b": 0.9234687689508794,
+   "wins": 1,
+   "ties": 0,
+   "losses": 7,
+   "p": 0.08559144085591441
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+extractive",
+   "metric": "rel_cite",
+   "n": 8,
+   "mean_a": 0.8916666666666666,
+   "mean_b": 0.73125,
+   "wins": 4,
+   "ties": 3,
+   "losses": 1,
+   "p": 0.2518748125187481
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+extractive",
+   "metric": "support",
+   "n": 8,
+   "mean_a": 0.76970625,
+   "mean_b": 1.0,
+   "wins": 0,
+   "ties": 0,
+   "losses": 8,
+   "p": 0.007799220077992201
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+lead",
+   "metric": "g1",
+   "n": 8,
+   "mean_a": 0.8653633527662958,
+   "mean_b": 0.8664401398848832,
+   "wins": 4,
+   "ties": 0,
+   "losses": 4,
+   "p": 1.0
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+lead",
+   "metric": "rel_cite",
+   "n": 8,
+   "mean_a": 0.8916666666666666,
+   "mean_b": 0.625,
+   "wins": 6,
+   "ties": 2,
+   "losses": 0,
+   "p": 0.029697030296970302
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+lead",
+   "metric": "support",
+   "n": 8,
+   "mean_a": 0.76970625,
+   "mean_b": 1.0,
+   "wins": 0,
+   "ties": 0,
+   "losses": 8,
+   "p": 0.007799220077992201
+  },
+  {
+   "a": "bm25+lead",
+   "b": "tfidf+lead",
+   "metric": "rouge1_f",
+   "n": 10,
+   "mean_a": 0.33333697496440046,
+   "mean_b": 0.32575062158148727,
+   "wins": 6,
+   "ties": 1,
+   "losses": 3,
+   "p": 0.40435956404359563
+  },
+  {
+   "a": "bm25+lead",
+   "b": "boolean+lead",
+   "metric": "rouge1_f",
+   "n": 10,
+   "mean_a": 0.33333697496440046,
+   "mean_b": 0.21072759441604605,
+   "wins": 10,
+   "ties": 0,
+   "losses": 0,
+   "p": 0.0024997500249975004
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "tfidf+extractive",
+   "metric": "rouge1_f",
+   "n": 10,
+   "mean_a": 0.41025713313058165,
+   "mean_b": 0.39735330550598463,
+   "wins": 5,
+   "ties": 2,
+   "losses": 3,
+   "p": 0.48025197480251974
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "boolean+extractive",
+   "metric": "rouge1_f",
+   "n": 10,
+   "mean_a": 0.41025713313058165,
+   "mean_b": 0.23879301089896918,
+   "wins": 10,
+   "ties": 0,
+   "losses": 0,
+   "p": 0.0024997500249975004
+  },
+  {
+   "a": "bm25+rag",
+   "b": "tfidf+rag",
+   "metric": "rouge1_f",
+   "n": 6,
+   "mean_a": 0.4656758495926672,
+   "mean_b": 0.43959749124451514,
+   "wins": 3,
+   "ties": 0,
+   "losses": 3,
+   "p": 0.5614438556144385
+  },
+  {
+   "a": "bm25+rag",
+   "b": "boolean+rag",
+   "metric": "rouge1_f",
+   "n": 5,
+   "mean_a": 0.48394470935077294,
+   "mean_b": 0.07827061665452396,
+   "wins": 5,
+   "ties": 0,
+   "losses": 0,
+   "p": 0.0634936506349365
+  },
+  {
+   "a": "bm25+extractive",
+   "b": "bm25+lead",
+   "metric": "rouge1_f",
+   "n": 10,
+   "mean_a": 0.41025713313058165,
+   "mean_b": 0.33333697496440046,
+   "wins": 8,
+   "ties": 0,
+   "losses": 2,
+   "p": 0.0100989901009899
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+extractive",
+   "metric": "rouge1_f",
+   "n": 6,
+   "mean_a": 0.4656758495926672,
+   "mean_b": 0.4125440227889048,
+   "wins": 5,
+   "ties": 0,
+   "losses": 1,
+   "p": 0.06319368063193681
+  },
+  {
+   "a": "bm25+rag",
+   "b": "bm25+lead",
+   "metric": "rouge1_f",
+   "n": 6,
+   "mean_a": 0.4656758495926672,
+   "mean_b": 0.3397004285210019,
+   "wins": 6,
+   "ties": 0,
+   "losses": 0,
+   "p": 0.032396760323967606
+  }
+ ],
+ "correlation": {
+  "lead": {
+   "n": 66,
+   "pearson_p5_g1": 0.8327709264173612,
+   "spearman_p5_g1": 0.8577868272011299,
+   "spearman_p5_relcite": 0.9974583184702985
+  },
+  "extractive": {
+   "n": 66,
+   "pearson_p5_g1": 0.7864253891381321,
+   "spearman_p5_g1": 0.8399849888445018,
+   "spearman_p5_relcite": 0.9458228975740335
+  },
+  "rag": {
+   "n": 17,
+   "pearson_p5_g1": 0.6914299590026385,
+   "spearman_p5_g1": 0.6450916708167265,
+   "spearman_p5_relcite": 0.6401513315790506
+  }
+ }
+}

@@ -1,0 +1,1718 @@
+{
+ "n_queries": 22,
+ "per_query": {
+  "bm25": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.5,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.8333333333333334,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.75,
+    "P@10": 0.3,
+    "R@10": 0.75
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.3,
+    "R@10": 0.6
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.6,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "Tonle Sap floating villages": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.6,
+    "R@10": 0.8571428571428571
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.4,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.6,
+    "P@10": 0.5,
+    "R@10": 1.0
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.09090909090909091,
+    "P@10": 0.2,
+    "R@10": 0.18181818181818182
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.11904761904761904,
+    "P@10": 0.8,
+    "R@10": 0.19047619047619047
+   },
+   "automobile transport between cities": {
+    "RR": 0.047619047619047616,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  },
+  "tfidf": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.2,
+    "R@5": 0.16666666666666666,
+    "P@10": 0.1,
+    "R@10": 0.16666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 0.2,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 0.14285714285714285,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 0.25,
+    "P@5": 0.4,
+    "R@5": 0.3333333333333333,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.5,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Tonle Sap floating villages": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.42857142857142855,
+    "P@10": 0.5,
+    "R@10": 0.7142857142857143
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 0.1,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.09090909090909091
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.2,
+    "R@10": 0.13333333333333333
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.3076923076923077,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.07142857142857142,
+    "P@10": 0.6,
+    "R@10": 0.14285714285714285
+   },
+   "automobile transport between cities": {
+    "RR": 0.125,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.058823529411764705
+   }
+  },
+  "bm25_nostem": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.5,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.8333333333333334,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.7,
+    "R@10": 0.4666666666666667
+   },
+   "ferry to Koh Rong island": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.75,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.5,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "Tonle Sap floating villages": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.6,
+    "R@10": 0.8571428571428571
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.4,
+    "R@5": 0.5,
+    "P@10": 0.3,
+    "R@10": 0.75
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 0.5,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.09090909090909091,
+    "P@10": 0.1,
+    "R@10": 0.09090909090909091
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.9,
+    "R@10": 0.36
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.3,
+    "R@10": 0.2
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 1.0,
+    "R@10": 0.7692307692307693
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.3,
+    "R@10": 0.1875
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.3,
+    "R@10": 0.2
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.07142857142857142,
+    "P@10": 0.6,
+    "R@10": 0.14285714285714285
+   },
+   "automobile transport between cities": {
+    "RR": 0.07692307692307693,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  },
+  "bm25_nostop": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.5,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.8333333333333334,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.3333333333333333,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.75,
+    "P@10": 0.3,
+    "R@10": 0.75
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.6,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "Tonle Sap floating villages": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.5,
+    "R@10": 0.7142857142857143
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.4,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.8,
+    "P@10": 0.5,
+    "R@10": 1.0
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.09090909090909091,
+    "P@10": 0.2,
+    "R@10": 0.18181818181818182
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.4,
+    "R@10": 0.26666666666666666
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.11904761904761904,
+    "P@10": 0.8,
+    "R@10": 0.19047619047619047
+   },
+   "automobile transport between cities": {
+    "RR": 0.043478260869565216,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  },
+  "tfidf_nostem": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.16666666666666666,
+    "P@10": 0.1,
+    "R@10": 0.16666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 0.2,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 0.125,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 0.2,
+    "P@5": 0.2,
+    "R@5": 0.16666666666666666,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.5,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Tonle Sap floating villages": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.4,
+    "R@10": 0.5714285714285714
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.25,
+    "P@5": 0.4,
+    "R@5": 0.5,
+    "P@10": 0.3,
+    "R@10": 0.75
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 0.14285714285714285,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.09090909090909091
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.2,
+    "P@10": 0.9,
+    "R@10": 0.36
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 0.5,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.3,
+    "R@10": 0.2
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.3,
+    "R@10": 0.2
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.07142857142857142,
+    "P@10": 0.4,
+    "R@10": 0.09523809523809523
+   },
+   "automobile transport between cities": {
+    "RR": 0.1,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.058823529411764705
+   }
+  },
+  "tfidf_nostop": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 0.16666666666666666,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.16666666666666666
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 0.14285714285714285,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 0.3333333333333333,
+    "P@5": 0.4,
+    "R@5": 0.3333333333333333,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.5,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Tonle Sap floating villages": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.42857142857142855,
+    "P@10": 0.5,
+    "R@10": 0.7142857142857143
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 0.02857142857142857,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.2,
+    "R@10": 0.13333333333333333
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.3076923076923077,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.4,
+    "R@10": 0.6666666666666666
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 0.5,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.07142857142857142,
+    "P@10": 0.7,
+    "R@10": 0.16666666666666666
+   },
+   "automobile transport between cities": {
+    "RR": 0.03571428571428571,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  },
+  "bm25_b0": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.5,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.5,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.8333333333333334,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.7,
+    "R@10": 0.4666666666666667
+   },
+   "ferry to Koh Rong island": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.75,
+    "P@10": 0.3,
+    "R@10": 0.75
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.5,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.8,
+    "P@10": 0.4,
+    "R@10": 0.8
+   },
+   "Tonle Sap floating villages": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.6,
+    "R@10": 0.8571428571428571
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.5,
+    "P@5": 0.2,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.3,
+    "R@10": 0.6
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.09090909090909091,
+    "P@10": 0.3,
+    "R@10": 0.2727272727272727
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 1.0,
+    "R@10": 0.7692307692307693
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.6,
+    "R@10": 1.0
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.1875,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.2,
+    "P@10": 0.4,
+    "R@10": 0.26666666666666666
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.11904761904761904,
+    "P@10": 1.0,
+    "R@10": 0.23809523809523808
+   },
+   "automobile transport between cities": {
+    "RR": 0.021739130434782608,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  },
+  "bm25_b1": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.16666666666666666,
+    "P@10": 0.3,
+    "R@10": 0.5
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 1.0,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "RR": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.5,
+    "P@10": 0.1,
+    "R@10": 0.5
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.8333333333333334,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "crossing the Thai border at Poipet": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.6,
+    "R@10": 0.4
+   },
+   "ferry to Koh Rong island": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "visiting Angkor Wat at sunrise": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.75,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "temples to see at Koh Ker": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.2,
+    "P@10": 0.3,
+    "R@10": 0.6
+   },
+   "Bokor National Park hill station sights": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.4,
+    "P@10": 0.2,
+    "R@10": 0.4
+   },
+   "Tonle Sap floating villages": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.5714285714285714,
+    "P@10": 0.6,
+    "R@10": 0.8571428571428571
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "RR": 0.25,
+    "P@5": 0.4,
+    "R@5": 0.5,
+    "P@10": 0.4,
+    "R@10": 1.0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "RR": 0.5,
+    "P@5": 0.6,
+    "R@5": 0.6,
+    "P@10": 0.5,
+    "R@10": 1.0
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "RR": 0.25,
+    "P@5": 0.2,
+    "R@5": 0.09090909090909091,
+    "P@10": 0.2,
+    "R@10": 0.18181818181818182
+   },
+   "ATM and exchanging money in Cambodia": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.16,
+    "P@10": 0.8,
+    "R@10": 0.32
+   },
+   "Angkor pass ticket price": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 1.0,
+    "P@10": 0.2,
+    "R@10": 1.0
+   },
+   "scams and safety tips for tourists": {
+    "RR": 1.0,
+    "P@5": 0.4,
+    "R@5": 0.13333333333333333,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "RR": 1.0,
+    "P@5": 1.0,
+    "R@5": 0.38461538461538464,
+    "P@10": 0.9,
+    "R@10": 0.6923076923076923
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.6666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.8333333333333334
+   },
+   "traditional Khmer food like amok": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.25,
+    "P@10": 0.4,
+    "R@10": 0.25
+   },
+   "motorbike rental": {
+    "RR": 1.0,
+    "P@5": 0.8,
+    "R@5": 0.26666666666666666,
+    "P@10": 0.5,
+    "R@10": 0.3333333333333333
+   },
+   "cheap places to sleep": {
+    "RR": 1.0,
+    "P@5": 0.6,
+    "R@5": 0.07142857142857142,
+    "P@10": 0.8,
+    "R@10": 0.19047619047619047
+   },
+   "automobile transport between cities": {
+    "RR": 0.07142857142857142,
+    "P@5": 0.0,
+    "R@5": 0.0,
+    "P@10": 0.0,
+    "R@10": 0.0
+   }
+  }
+ },
+ "boolean_sets": {
+  "boolean_or": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "P": 0.015789473684210527,
+    "R": 1.0,
+    "F1": 0.031088082901554404,
+    "size": 380
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "P": 0.012307692307692308,
+    "R": 1.0,
+    "F1": 0.0243161094224924,
+    "size": 325
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "P": 0.006172839506172839,
+    "R": 1.0,
+    "F1": 0.012269938650306747,
+    "size": 324
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "P": 0.01948051948051948,
+    "R": 1.0,
+    "F1": 0.03821656050955414,
+    "size": 308
+   },
+   "crossing the Thai border at Poipet": {
+    "P": 0.08823529411764706,
+    "R": 1.0,
+    "F1": 0.1621621621621622,
+    "size": 170
+   },
+   "ferry to Koh Rong island": {
+    "P": 0.041379310344827586,
+    "R": 1.0,
+    "F1": 0.07947019867549668,
+    "size": 145
+   },
+   "visiting Angkor Wat at sunrise": {
+    "P": 0.017543859649122806,
+    "R": 1.0,
+    "F1": 0.034482758620689655,
+    "size": 228
+   },
+   "temples to see at Koh Ker": {
+    "P": 0.01644736842105263,
+    "R": 1.0,
+    "F1": 0.032362459546925564,
+    "size": 304
+   },
+   "Bokor National Park hill station sights": {
+    "P": 0.02100840336134454,
+    "R": 1.0,
+    "F1": 0.041152263374485604,
+    "size": 238
+   },
+   "Tonle Sap floating villages": {
+    "P": 0.056451612903225805,
+    "R": 1.0,
+    "F1": 0.10687022900763359,
+    "size": 124
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "P": 0.07272727272727272,
+    "R": 1.0,
+    "F1": 0.13559322033898305,
+    "size": 55
+   },
+   "cheap budget guesthouses in Kampot": {
+    "P": 0.0423728813559322,
+    "R": 1.0,
+    "F1": 0.0813008130081301,
+    "size": 118
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "P": 0.03064066852367688,
+    "R": 1.0,
+    "F1": 0.059459459459459456,
+    "size": 359
+   },
+   "ATM and exchanging money in Cambodia": {
+    "P": 0.07987220447284345,
+    "R": 1.0,
+    "F1": 0.14792899408284022,
+    "size": 313
+   },
+   "Angkor pass ticket price": {
+    "P": 0.007246376811594203,
+    "R": 1.0,
+    "F1": 0.014388489208633093,
+    "size": 276
+   },
+   "scams and safety tips for tourists": {
+    "P": 0.07878787878787878,
+    "R": 0.8666666666666667,
+    "F1": 0.14444444444444443,
+    "size": 165
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "P": 0.04100946372239748,
+    "R": 1.0,
+    "F1": 0.0787878787878788,
+    "size": 317
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "P": 0.3157894736842105,
+    "R": 1.0,
+    "F1": 0.4799999999999999,
+    "size": 19
+   },
+   "traditional Khmer food like amok": {
+    "P": 0.05426356589147287,
+    "R": 0.875,
+    "F1": 0.10218978102189781,
+    "size": 258
+   },
+   "motorbike rental": {
+    "P": 0.15492957746478872,
+    "R": 0.7333333333333333,
+    "F1": 0.25581395348837205,
+    "size": 71
+   },
+   "cheap places to sleep": {
+    "P": 0.19534883720930232,
+    "R": 1.0,
+    "F1": 0.3268482490272373,
+    "size": 215
+   },
+   "automobile transport between cities": {
+    "P": 0.035175879396984924,
+    "R": 0.4117647058823529,
+    "F1": 0.06481481481481481,
+    "size": 199
+   }
+  },
+  "boolean_and": {
+   "how to get from Phnom Penh to Siem Reap by bus": {
+    "P": 0.2857142857142857,
+    "R": 1.0,
+    "F1": 0.4444444444444445,
+    "size": 21
+   },
+   "boat trip between Siem Reap and Battambang": {
+    "P": 1.0,
+    "R": 0.75,
+    "F1": 0.8571428571428571,
+    "size": 3
+   },
+   "taxi from Phnom Penh to Kampot": {
+    "P": 0.3333333333333333,
+    "R": 0.5,
+    "F1": 0.4,
+    "size": 3
+   },
+   "train from Phnom Penh to Sihanoukville": {
+    "P": 0.8333333333333334,
+    "R": 0.8333333333333334,
+    "F1": 0.8333333333333334,
+    "size": 6
+   },
+   "crossing the Thai border at Poipet": {
+    "P": 1.0,
+    "R": 0.26666666666666666,
+    "F1": 0.4210526315789474,
+    "size": 4
+   },
+   "ferry to Koh Rong island": {
+    "P": 0.8571428571428571,
+    "R": 1.0,
+    "F1": 0.923076923076923,
+    "size": 7
+   },
+   "visiting Angkor Wat at sunrise": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "temples to see at Koh Ker": {
+    "P": 0.3333333333333333,
+    "R": 0.6,
+    "F1": 0.42857142857142855,
+    "size": 9
+   },
+   "Bokor National Park hill station sights": {
+    "P": 1.0,
+    "R": 0.2,
+    "F1": 0.33333333333333337,
+    "size": 1
+   },
+   "Tonle Sap floating villages": {
+    "P": 0.6363636363636364,
+    "R": 1.0,
+    "F1": 0.7777777777777778,
+    "size": 11
+   },
+   "wildlife and Irrawaddy dolphins in Kratie": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "cheap budget guesthouses in Kampot": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "how much does a hotel cost in Siem Reap": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "ATM and exchanging money in Cambodia": {
+    "P": 0.5,
+    "R": 0.08,
+    "F1": 0.13793103448275865,
+    "size": 4
+   },
+   "Angkor pass ticket price": {
+    "P": 1.0,
+    "R": 0.5,
+    "F1": 0.6666666666666666,
+    "size": 1
+   },
+   "scams and safety tips for tourists": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "visa requirements and e-visa for Cambodia": {
+    "P": 1.0,
+    "R": 0.46153846153846156,
+    "F1": 0.631578947368421,
+    "size": 6
+   },
+   "vaccinations and health risks such as dengue and malaria": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   },
+   "traditional Khmer food like amok": {
+    "P": 1.0,
+    "R": 0.0625,
+    "F1": 0.11764705882352941,
+    "size": 1
+   },
+   "motorbike rental": {
+    "P": 0.4444444444444444,
+    "R": 0.26666666666666666,
+    "F1": 0.33333333333333337,
+    "size": 9
+   },
+   "cheap places to sleep": {
+    "P": 1.0,
+    "R": 0.23809523809523808,
+    "F1": 0.3846153846153846,
+    "size": 10
+   },
+   "automobile transport between cities": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "size": 0
+   }
+  }
+ },
+ "tests": [
+  {
+   "a": "bm25",
+   "b": "tfidf",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.6181818181818182,
+   "mean_b": 0.43636363636363634,
+   "diff": 0.18181818181818182,
+   "wins": 15,
+   "ties": 5,
+   "losses": 2,
+   "p": 0.0013998600139986002
+  },
+  {
+   "a": "bm25",
+   "b": "tfidf",
+   "metric": "R@5",
+   "n": 22,
+   "mean_a": 0.4572424545151818,
+   "mean_b": 0.3055390442890443,
+   "diff": 0.15170341022613745,
+   "wins": 15,
+   "ties": 5,
+   "losses": 2,
+   "p": 0.0028997100289971
+  },
+  {
+   "a": "bm25",
+   "b": "tfidf",
+   "metric": "RR",
+   "n": 22,
+   "mean_a": 0.8695887445887446,
+   "mean_b": 0.6091450216450216,
+   "diff": 0.2604437229437229,
+   "wins": 11,
+   "ties": 8,
+   "losses": 3,
+   "p": 0.007499250074992501
+  },
+  {
+   "a": "bm25",
+   "b": "tfidf",
+   "metric": "P@10",
+   "n": 22,
+   "mean_a": 0.4500000000000001,
+   "mean_b": 0.3909090909090909,
+   "diff": 0.0590909090909092,
+   "wins": 9,
+   "ties": 10,
+   "losses": 3,
+   "p": 0.046795320467953205
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_nostem",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.6181818181818182,
+   "mean_b": 0.5545454545454546,
+   "diff": 0.06363636363636357,
+   "wins": 5,
+   "ties": 17,
+   "losses": 0,
+   "p": 0.0644935506449355
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_nostem",
+   "metric": "P@10",
+   "n": 22,
+   "mean_a": 0.4500000000000001,
+   "mean_b": 0.41363636363636364,
+   "diff": 0.03636363636363648,
+   "wins": 8,
+   "ties": 9,
+   "losses": 5,
+   "p": 0.21177882211778823
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_nostop",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.6181818181818182,
+   "mean_b": 0.6181818181818182,
+   "diff": 0.0,
+   "wins": 2,
+   "ties": 18,
+   "losses": 2,
+   "p": 1.0
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_nostop",
+   "metric": "RR",
+   "n": 22,
+   "mean_a": 0.8695887445887446,
+   "mean_b": 0.8959156785243741,
+   "diff": -0.02632693393562959,
+   "wins": 1,
+   "ties": 19,
+   "losses": 2,
+   "p": 0.49855014498550143
+  },
+  {
+   "a": "tfidf",
+   "b": "tfidf_nostem",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.43636363636363634,
+   "mean_b": 0.44545454545454555,
+   "diff": -0.00909090909090922,
+   "wins": 3,
+   "ties": 14,
+   "losses": 5,
+   "p": 1.0
+  },
+  {
+   "a": "tfidf",
+   "b": "tfidf_nostop",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.43636363636363634,
+   "mean_b": 0.43636363636363634,
+   "diff": 0.0,
+   "wins": 1,
+   "ties": 20,
+   "losses": 1,
+   "p": 1.0
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_b0",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.6181818181818182,
+   "mean_b": 0.609090909090909,
+   "diff": 0.009090909090909139,
+   "wins": 3,
+   "ties": 17,
+   "losses": 2,
+   "p": 1.0
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_b1",
+   "metric": "P@5",
+   "n": 22,
+   "mean_a": 0.6181818181818182,
+   "mean_b": 0.5727272727272728,
+   "diff": 0.04545454545454537,
+   "wins": 4,
+   "ties": 17,
+   "losses": 1,
+   "p": 0.24527547245275472
+  },
+  {
+   "a": "bm25",
+   "b": "bm25_b1",
+   "metric": "RR",
+   "n": 22,
+   "mean_a": 0.8695887445887446,
+   "mean_b": 0.8327922077922078,
+   "diff": 0.03679653679653683,
+   "wins": 2,
+   "ties": 19,
+   "losses": 1,
+   "p": 0.49465053494650535
+  }
+ ],
+ "n_relevant": {
+  "how to get from Phnom Penh to Siem Reap by bus": 6,
+  "boat trip between Siem Reap and Battambang": 4,
+  "taxi from Phnom Penh to Kampot": 2,
+  "train from Phnom Penh to Sihanoukville": 6,
+  "crossing the Thai border at Poipet": 15,
+  "ferry to Koh Rong island": 6,
+  "visiting Angkor Wat at sunrise": 4,
+  "temples to see at Koh Ker": 5,
+  "Bokor National Park hill station sights": 5,
+  "Tonle Sap floating villages": 7,
+  "wildlife and Irrawaddy dolphins in Kratie": 4,
+  "cheap budget guesthouses in Kampot": 5,
+  "how much does a hotel cost in Siem Reap": 11,
+  "ATM and exchanging money in Cambodia": 25,
+  "Angkor pass ticket price": 2,
+  "scams and safety tips for tourists": 15,
+  "visa requirements and e-visa for Cambodia": 13,
+  "vaccinations and health risks such as dengue and malaria": 6,
+  "traditional Khmer food like amok": 16,
+  "motorbike rental": 15,
+  "cheap places to sleep": 42,
+  "automobile transport between cities": 17
+ }
+}

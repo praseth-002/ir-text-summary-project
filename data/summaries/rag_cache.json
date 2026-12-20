@@ -52,5 +52,707 @@
    "total_tokens": 4300,
    "total_tool_use_tokens": 0
   }
+ },
+ "9a6d81a3c2fa560de8d33a10d69bc3be101267d2": {
+  "query": "how to get from Phnom Penh to Siem Reap by bus",
+  "chunk_ids": [
+   "poipet_23",
+   "battambang_30",
+   "bangkok_to_ho_chi_minh_city_overland_12",
+   "koh_kong_22",
+   "phnom_penh_70"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "From Phnom Penh, Siem Reap is within a few hours' reach, though travellers should watch out for guesthouses profiteering on bus tickets [5]. For coaches running between Siem Reap and Phnom Penh, modern air-con buses complete the trip in 5 to 7 hours with lunch included [3]. Companies making the journey include Giant Ibis, Mekong Express, Capitol, and Virak Buntham, with fares ranging from US$7 to US$15 [3]. The passages do not cover specific departure points, timetables, or ticket purchasing details for buses departing from Phnom Penh.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 741
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 741,
+   "total_output_tokens": 121,
+   "total_thought_tokens": 1837,
+   "total_tokens": 2699,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 741
+  }
+ },
+ "1933b68b3858ff719294da2a7527252d81c6cd36": {
+  "query": "how to get from Phnom Penh to Siem Reap by bus",
+  "chunk_ids": [
+   "angkor_01",
+   "angkor_02",
+   "angkor_07",
+   "angkor_08",
+   "angkor_11"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1234
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1234,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 238,
+   "total_tokens": 1481,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1234
+  }
+ },
+ "542940742d4dadf13680e53dffc7396b3e193490": {
+  "query": "boat trip between Siem Reap and Battambang",
+  "chunk_ids": [
+   "siem_reap_07",
+   "cambodia_44",
+   "tonle_sap_lake_06",
+   "battambang_06",
+   "battambang_03"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Boats between Siem Reap and Battambang cost US$20 [4] or US$20–25 [1], with a daily departure from Siem Reap at 07:00 [4]. The trip duration is reported as 5 hours [1], 5 to 8 hours [3], or 6 to 12 hours depending on the season and water levels [4]. Traversing Tonle Sap Lake and the Sangke River, the scenic route passes floating villages and cantilevered fishing nets, with Siem Reap arrivals docking at Phnom Krom Port [1][3][4]. During low water levels late in the dry season, passengers may need to transfer to smaller vessels mid-river [2] or complete the journey by minibus or pick-up truck [4].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1311
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1311,
+   "total_output_tokens": 162,
+   "total_thought_tokens": 1309,
+   "total_tokens": 2782,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1311
+  }
+ },
+ "fe6fff98a2dd5f4ca881dbbd8c53d5028816b37e": {
+  "query": "boat trip between Siem Reap and Battambang",
+  "chunk_ids": [
+   "battambang_30",
+   "battambang_10",
+   "battambang_03",
+   "koh_rong_08",
+   "tonle_sap_lake_06"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "A passenger ferry runs between Battambang and Siem Reap, taking 5 to 8 hours, and is considered by many as the best boat trip in Cambodia [5]. The route crosses the northwest corner of the Tonle Sap, but spends the majority of the journey travelling along the Sangke River [5]. Travelers can also rent a boat with a driver in either Battambang or Siem Reap, with prices varying per person or per boat [5]. The passages do not cover scheduled departure times, ferry ticket prices, or booking details.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 742
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 742,
+   "total_output_tokens": 109,
+   "total_thought_tokens": 1228,
+   "total_tokens": 2079,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 742
+  }
+ },
+ "b873ec6aa89abf7897c160c8ed0f743fec89f37f": {
+  "query": "boat trip between Siem Reap and Battambang",
+  "chunk_ids": [
+   "angkor_01",
+   "angkor_02",
+   "angkor_07",
+   "angkor_08",
+   "angkor_10"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1247
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1247,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 224,
+   "total_tokens": 1480,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1247
+  }
+ },
+ "5f642172d8deeb299038deba0286ed7f37c2bff8": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "chunk_ids": [
+   "kampot_07",
+   "kep_06",
+   "kampot_08",
+   "banlung_07",
+   "kampot_06"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Guesthouses in Phnom Penh can arrange a private taxi to Kampot for US$35 to US$50, with the journey taking about 2½ hours [1]. Prices are generally higher during major public holidays or if negotiated directly at Phnom Penh airport [1]. Alternatively, shared taxis cost US$5 to US$8 per seat and can be booked via your accommodation or caught directly at Psar Damkor [1]. Because these shared Toyota Camrys typically carry eight people including the driver, travellers with heavy luggage or who prefer extra personal space may want to pay double to reserve two front seats [1].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1137
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1137,
+   "total_output_tokens": 126,
+   "total_thought_tokens": 944,
+   "total_tokens": 2207,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1137
+  }
+ },
+ "2e6d1b451e5c48de74fe92a11d73702c22463849": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "chunk_ids": [
+   "kampot_08",
+   "bokor_national_park_18",
+   "kep_06",
+   "kampot_06",
+   "sihanoukville_08"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Shared taxis arriving in Kampot cost US$5 to US$8 per person for a two-hour journey, carrying up to seven passengers [4]. A private taxi from Phnom Penh to nearby Kep costs around US$40 to US$50 and takes 2½ to 3 hours [3]. Connecting between Kep and Kampot costs US$2 to US$3 by motorcycle taxi or US$6 to US$10 by tuk-tuk [3]. For direct travel between Phnom Penh and Kampot, a daily train departs Phnom Penh at 07:00, taking 3¾ hours and costing US$9 [1]. The passages do not cover direct taxi services, fares, or travel times from Phnom Penh to Kampot.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 987
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 987,
+   "total_output_tokens": 154,
+   "total_thought_tokens": 3448,
+   "total_tokens": 4589,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 987
+  }
+ },
+ "c66e6b89cc06f4c916461b1e57cb7f4c4a51465b": {
+  "query": "taxi from Phnom Penh to Kampot",
+  "chunk_ids": [
+   "angkor_13",
+   "angkor_16",
+   "angkor_23",
+   "angkor_31",
+   "angkor_32"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1225
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1225,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 301,
+   "total_tokens": 1535,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1225
+  }
+ },
+ "91e2fbdf7dc4f9619940c9c3586d1602ee76c4d5": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "chunk_ids": [
+   "kampot_08",
+   "sihanoukville_08",
+   "kep_05",
+   "cambodia_45",
+   "phnom_penh_12"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "A daily train departs Phnom Penh at 07:00 and takes 6 hours to reach Sihanoukville, arriving at 13:00 [2][4]. The journey costs US$10, and travellers are advised to buy tickets directly at the station because the official ticket website is not encrypted [2][4]. Along the route, scheduled intermediate stops include Takeo at 08:40, Kep at 10:20, and Kampot at 10:40 [2][4]. The train terminates at Sihanoukville Railway Station, located approximately 2½ km north of the city centre [2].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1484
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1484,
+   "total_output_tokens": 137,
+   "total_thought_tokens": 3010,
+   "total_tokens": 4631,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1484
+  }
+ },
+ "99269c15093bd8f47c2454ae935e08faf2904deb": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "chunk_ids": [
+   "kampot_08",
+   "sihanoukville_08",
+   "kep_05",
+   "pursat_05",
+   "sisophon_05"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "There is one daily train running between Phnom Penh and Sihanoukville, which stops along the way at Takeo, Kep, and Kampot [1][2][3]. Departing Phnom Penh at 07:00, the full trip to Sihanoukville takes 6 hours and costs US$10 [2]. The return train from Sihanoukville departs at 14:00 [2]. Sihanoukville Railway Station is situated about 2½ km north of the city centre [2].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 911
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 911,
+   "total_output_tokens": 108,
+   "total_thought_tokens": 1279,
+   "total_tokens": 2298,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 911
+  }
+ },
+ "c0baa106a8f9698d120065b3e8841da565850450": {
+  "query": "train from Phnom Penh to Sihanoukville",
+  "chunk_ids": [
+   "angkor_13",
+   "angkor_16",
+   "angkor_23",
+   "angkor_31",
+   "angkor_32"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1227
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1227,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 195,
+   "total_tokens": 1431,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1227
+  }
+ },
+ "e33dab87bb34daa59983760d00dec22ecf4c02c3": {
+  "query": "crossing the Thai border at Poipet",
+  "chunk_ids": [
+   "cambodia_26",
+   "cambodia_38",
+   "poipet_15",
+   "poipet_03",
+   "battambang_04"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The Aranyaprathet–Poipet border crossing is located in central Poipet, 6 km from Aranyaprathet, and opens from 07:00 to 20:00 [1][4]. Cambodian visas on arrival are issued here, though officers usually demand bribes of at least US$5 [1]. Thai trains run from Bangkok to Ban Klong Luk directly beside the border, and Rongkleu Market sits adjacent to Thai immigration facilities [2][4]. In Poipet, minibuses depart opposite the train station for Battambang (taking 2–3 hours and costing US$4–5), where travellers can catch trains to Phnom Penh [2][5]. Travellers should avoid the unofficial bamboo bridge crossing south of the station, as the Thai side is a minefield [3].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1191
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1191,
+   "total_output_tokens": 173,
+   "total_thought_tokens": 1833,
+   "total_tokens": 3197,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1191
+  }
+ },
+ "8572958ed66733922917588ce40b490dc16985dd": {
+  "query": "crossing the Thai border at Poipet",
+  "chunk_ids": [
+   "poipet_23",
+   "poipet_03",
+   "cambodia_38",
+   "cambodia_26",
+   "battambang_04"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The Aranyaprathet–Poipet border crossing is open daily from 07:00 to 20:00 and provides Cambodian visas on arrival [2][4]. Trains run from Bangkok to Ban Klong Luk adjacent to the crossing, where the nearby Rongkleu Market offers banks, money exchangers, and buses [2][3]. The crossing is notorious for scams and corruption, with Cambodian immigration officials typically demanding bribes of at least US$5 to process visas [4]. Onward travel on paved roads includes minibuses to Battambang (taking 2–3 hours for US$4–5) and buses to Phnom Penh (taking 8 to 10 hours) [1][3][4][5]. The passages do not cover official Cambodian visa fees or required entry documents.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 999
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 999,
+   "total_output_tokens": 167,
+   "total_thought_tokens": 2114,
+   "total_tokens": 3280,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 999
+  }
+ },
+ "edc2f2cd86fb0e77d3b924b805ea3c9d744e0462": {
+  "query": "crossing the Thai border at Poipet",
+  "chunk_ids": [
+   "anlong_veng_01",
+   "anlong_veng_02",
+   "anlong_veng_04",
+   "anlong_veng_05",
+   "anlong_veng_06"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1045
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1045,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 255,
+   "total_tokens": 1309,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1045
+  }
+ },
+ "a28665254dc4cf7b823cbd615c4474271e5fff53": {
+  "query": "ferry to Koh Rong island",
+  "chunk_ids": [
+   "koh_rong_01",
+   "koh_rong_08",
+   "koh_rong_20",
+   "koh_rong_03",
+   "sihanoukville_22"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Travellers can reach Koh Rong by taking daily ferries from Sihanoukville [4][5]. As of 2012, basic ferries head to Koh Tuich, taking about two hours and departing Sihanoukville at 08:00 and 13:30, with return trips at 10:00 and 16:00 [4]. From the Sihanoukville tourist pier, 2024 ferry services cost US$25 and include operators like Buva Sea, Speed Ferry Cambodia, and GTVC, which runs four daily trips at 08:00, 11:00, 14:00, and 16:00 [5]. Onboard conditions include wooden benches, roof access, and a small working toilet, but passengers should bring their own snacks, water, sunscreen, and hats [4].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1007
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1007,
+   "total_output_tokens": 188,
+   "total_thought_tokens": 2376,
+   "total_tokens": 3571,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1007
+  }
+ },
+ "9a38115fd626f237a78ec7780f83e19b5d4651f4": {
+  "query": "ferry to Koh Rong island",
+  "chunk_ids": [
+   "angkor_12",
+   "angkor_13",
+   "angkor_16",
+   "angkor_26",
+   "angkor_28"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1865
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1865,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 310,
+   "total_tokens": 2184,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1865
+  }
+ },
+ "4d707d1f947f037a86e54cc2466520f88ab4f456": {
+  "query": "visiting Angkor Wat at sunrise",
+  "chunk_ids": [
+   "angkor_19",
+   "angkor_12",
+   "angkor_15",
+   "kampong_cham_11",
+   "angkor_21"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Visitors can enter the park beginning at 05:00, and the temples open at sunrise [3]. Tuk-tuk drivers can start tours at 05:00 for sunrise at Angkor Wat, though some add a US$3 extra fee [2]. Alternatively, travellers can cycle the 6 km from Siem Reap, but should rent a bike the day before since rental shops typically open at 07:00 [2]. The sun rises behind Angkor Wat with the best colors visible just before it climbs into view; in November and December, position yourself to the extreme left of the entry tower [1].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1929
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1929,
+   "total_output_tokens": 127,
+   "total_thought_tokens": 2044,
+   "total_tokens": 4100,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1929
+  }
+ },
+ "82c4fd30145a69b813d7725459550774b8e57e90": {
+  "query": "visiting Angkor Wat at sunrise",
+  "chunk_ids": [
+   "kampong_cham_11",
+   "angkor_19",
+   "siem_reap_16",
+   "angkor_15",
+   "angkor_12"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Visitors can enter Angkor Archaeological Park starting at 05:00, with temples opening at sunrise [4]. The sun rises behind Angkor Wat, presenting the best colors just before it appears; in November–December, grab a spot to the extreme left of the entry tower because the sun rises on the right [2]. To arrive for sunrise, travellers can hire a tuk-tuk driver starting at 05:00, which costs around US$20 or US$15 with an extra fee of US$3 or slightly more [3][5]. Alternatively, rent a bicycle the day before for US$3–4 per day since most rental shops open at 07:00, and ride about 6 km from Siem Reap [5].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1838
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1838,
+   "total_output_tokens": 156,
+   "total_thought_tokens": 0,
+   "total_tokens": 1994,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1838
+  }
+ },
+ "b34a974fed2b56ec25f0be91d75fdc697dc8fd96": {
+  "query": "visiting Angkor Wat at sunrise",
+  "chunk_ids": [
+   "angkor_01",
+   "angkor_02",
+   "angkor_03",
+   "angkor_04",
+   "angkor_05"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "When visiting Angkor Wat, travellers must keep their shoulders and knees covered, as a scarf over the shoulders may not be accepted and inappropriately dressed visitors risk being refused entry to the highest tier [2]. The park has no accommodations and few facilities, so visitors base themselves in the tourist hub of Siem Reap, located 6 km to the south [2]. The temple features a pyramidal shape topped by five towers and is surrounded by a moat that still contains water [3][4]. The passages do not cover information about visiting at sunrise, including opening hours, transportation, or sunrise viewing locations.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1200
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1200,
+   "total_output_tokens": 117,
+   "total_thought_tokens": 3010,
+   "total_tokens": 4327,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1200
+  }
+ },
+ "2a7f42991059521caf78f41abf4f7363a43934dc": {
+  "query": "temples to see at Koh Ker",
+  "chunk_ids": [
+   "koh_ker_05",
+   "koh_ker_17",
+   "koh_ker_13",
+   "koh_ker_11",
+   "koh_ker_12"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "At Koh Ker, travellers can visit Prasat Damrei, an elephant temple featuring an enclosure, one tower, and two remaining elephant sculptures [4]. Along the ring road, visitors can see the sprawling, jungle-entangled complex of Prasat Beng, as well as four square shrines that house two-meter-high lingas [4]. Sites also include the main sanctuary beside the parking lot, a temple east of the baray displaying the Banteay Srei style, and various brick, sandstone, or laterite sanctuaries [4][5]. Guides can also be arranged through travel agencies to point out reliefs and inscriptions across the monuments [3].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1506
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1506,
+   "total_output_tokens": 131,
+   "total_thought_tokens": 1217,
+   "total_tokens": 2854,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1506
+  }
+ },
+ "a881161cc107716392e01a025da07ac34eb36cb0": {
+  "query": "temples to see at Koh Ker",
+  "chunk_ids": [
+   "koh_ker_15",
+   "koh_ker_01",
+   "koh_ker_17",
+   "koh_ker_05",
+   "koh_ker_07"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Koh Ker is a remote, mostly unrestored UNESCO World Heritage archaeological site featuring a main temple complex and smaller sanctuaries [2][4]. Most ruins are visible from a ring-road starting north of the parking area, with small paths of 100 to 200 meters leading to temples [5]. To view the best inscriptions and reliefs across the site, travellers can hire a car and guide for about US$140 [5]. The passages do not cover the specific names or descriptions of individual temples to see at Koh Ker.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1031
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1031,
+   "total_output_tokens": 110,
+   "total_thought_tokens": 1672,
+   "total_tokens": 2813,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1031
+  }
+ },
+ "2b50513a22b2ef0cc596bfc52afda340099ec2cc": {
+  "query": "temples to see at Koh Ker",
+  "chunk_ids": [
+   "angkor_02",
+   "angkor_03",
+   "angkor_05",
+   "angkor_06",
+   "angkor_07"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1238
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1238,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 337,
+   "total_tokens": 1584,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1238
+  }
+ },
+ "7b9a568073281c0f865605bc5e7bb6023154515e": {
+  "query": "Bokor National Park hill station sights",
+  "chunk_ids": [
+   "bokor_national_park_01",
+   "bokor_national_park_02",
+   "bokor_national_park_16",
+   "bokor_national_park_06",
+   "kampot_11"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Located at 1,080 meters, Bokor Hill Station features quiet historic buildings, including the shell of a church and a historic casino that now houses the Le Bokor Palace luxury hotel [1][2][3][5]. Visitors can explore forest tracks starting behind an old tea plantation or near a waterfall that flows during the wet season, while taking in sublime views and a cooler climate [5]. Guided tours from Kampot take 1 to 2 hours and cost approximately US$10 with lunch included, while basic dorm beds are available at the ranger station for US$5 [3][5]. The passages do not cover operating hours or admission fees for individual sights.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1002
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1002,
+   "total_output_tokens": 138,
+   "total_thought_tokens": 1523,
+   "total_tokens": 2663,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1002
+  }
+ },
+ "1905728959a84957f306e69eeade9b7bd510e8b0": {
+  "query": "Bokor National Park hill station sights",
+  "chunk_ids": [
+   "bokor_national_park_01",
+   "bokor_national_park_18",
+   "bokor_national_park_15",
+   "anlong_veng_06",
+   "bokor_national_park_16"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The primary feature of Preah Monivong Bokor National Park is an old French hill station situated at 1,080 meters [1]. Sights at the hill station include the park's historic casino, which now houses the luxury hotel Le Bokor Palace [5]. Visitors can reach the area on a day trip from Kampot or Sihanoukville, travelling via a single road that serves as both the way up and the only way out [1][2]. The passages do not cover other specific sights, landmarks, or viewpoints at the hill station.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 583
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 583,
+   "total_output_tokens": 116,
+   "total_thought_tokens": 1274,
+   "total_tokens": 1973,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 583
+  }
+ },
+ "839d77bbd7cef28719e5fa9c7dffa15d87139803": {
+  "query": "Bokor National Park hill station sights",
+  "chunk_ids": [
+   "angkor_01",
+   "angkor_02",
+   "angkor_03",
+   "angkor_04",
+   "angkor_05"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1202
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1202,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 143,
+   "total_tokens": 1354,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1202
+  }
+ },
+ "87ec9bd94057553c8079d5ee77c90eabd7226f4f": {
+  "query": "Tonle Sap floating villages",
+  "chunk_ids": [
+   "tonle_sap_lake_06",
+   "angkor_31",
+   "tonle_sap_lake_07",
+   "pursat_13",
+   "tonle_sap_lake_02"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Tonle Sap Lake contains over a hundred floating communities where entire villages, including houses and schools, are towed to deeper waters when lake levels drop [3][5]. Popular destinations include Chong Kneas, located 15 km [3] or 16 km [2] from Siem Reap, Kompong Phluk, located 20 km [3] or 31 km [2] from Siem Reap, and Kampong Luang, situated 28 km from Pursat [2][3][4]. Visitors can access these settlements and hire a boat with a driver from hubs such as Siem Reap, Battambang, Kampong Chhnang, and Phnom Penh [1]. Travellers visiting Chong Kneas and Kompong Phluk are advised to exercise caution and read up beforehand due to reported scam practices [3].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1298
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1298,
+   "total_output_tokens": 169,
+   "total_thought_tokens": 3331,
+   "total_tokens": 4798,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1298
+  }
  }
 }

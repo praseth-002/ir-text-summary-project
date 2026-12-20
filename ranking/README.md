@@ -35,6 +35,8 @@ chunks = search("getting from Phnom Penh to Siem Reap", method="bm25", k=5)
 - 22 queries: 19 information needs over the 4 proposal topics, plus 3 vocabulary-mismatch queries for the failure analysis.
 - Default preprocessing: stop words removed and Porter stemming on. Default BM25 settings: k1 = 1.5, b = 0.75. Main cutoff: k = 5, because that is how many chunks the summarizer receives.
 
+> **Note from Evaluation (2026-12-19):** the tables in sections 1–3 below were computed with the earlier rule-based labels. With the reviewed labels now in `data/qrels.json`, every number changed. BM25 is now P@5 0.618 / MRR 0.870, TF-IDF 0.436 / 0.609, and BM25 beats TF-IDF on P@5 in 15 queries, ties 5 and loses 2 (p ≈ 0.001). Some details changed too: stemming now helps BM25 P@5 by +0.063, and b = 0 ties b = 0.75 at k1 = 1.2. The conclusions still hold. For the current numbers, see [`evaluation/RESULTS.md`](../evaluation/RESULTS.md) (regenerate with `python -m evaluation.run_all`). The significance tests are in `evaluation/retrieval_eval.py`.
+
 ## 1. Boolean vs TF-IDF vs BM25
 
 | Method | P@5 | R@5 | MRR |
