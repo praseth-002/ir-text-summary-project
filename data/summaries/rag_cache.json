@@ -754,5 +754,112 @@
    "total_tool_use_tokens": 0,
    "initial_input_tokens": 1298
   }
+ },
+ "7045f1c5b3bf77da8374350f79c8d8b6c8e8757b": {
+  "query": "how to get from Phnom Penh to Siem Reap by bus",
+  "chunk_ids": [
+   "bangkok_to_ho_chi_minh_city_overland_12",
+   "sihanoukville_05",
+   "siem_reap_04",
+   "phnom_penh_08"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "Buses to Siem Reap travel along well-paved highways on either side of the Tonle Sap, departing mainly in the morning or early afternoon with some night options available [3][4]. In Phnom Penh, departures operate from individual company offices rather than a central station, including Giant Ibis north of the night market and Mekong Express or Capitol Tours west of the central market [4]. Tickets for premium lines like VET Air Bus Express or economy services can be booked via BookMeBus or Camboticket, and arrivals often terminate east of Siem Reap [3]. The passages do not cover the trip duration or ticket prices for travelling from Phnom Penh to Siem Reap.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1306
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1306,
+   "total_output_tokens": 134,
+   "total_thought_tokens": 3700,
+   "total_tokens": 5140,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1306
+  }
+ },
+ "8db42776b75b2febc4b6a2820c5cc7e2a99f6519": {
+  "query": "hotel price in kep",
+  "chunk_ids": [
+   "kampot_09",
+   "kep_18",
+   "kep_13",
+   "kep_16",
+   "kep_04"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "In Kep, basic budget rooms cost around US$10, which is higher than the US$5 typical elsewhere in the country [2]. The Beach House Kep, situated right on the beach behind the white lady statue on Kep Beach Road, offers rooms starting from 170,000 riel [2]. Boathouse on 33A Sangkat Pray Thom provides room options ranging from US$8 to US$30 [2]. Additionally, Botanica on National Road 33a offers bungalows with a shower and fan or air conditioning priced between US$10 and US$25 [2].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1237
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1237,
+   "total_output_tokens": 129,
+   "total_thought_tokens": 1712,
+   "total_tokens": 3078,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1237
+  }
+ },
+ "05bae0c8bb0f6386e519104bd86ad867c9b485d9": {
+  "query": "hotel in kampot",
+  "chunk_ids": [
+   "kampot_09",
+   "kampot_28",
+   "bokor_national_park_06",
+   "sihanoukville_06",
+   "kampot_07"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "In Kampot, NyNy Hotel near the salt mine roundabout offers fan and air-conditioned rooms with en suite baths and Wi-Fi for USD 6 to 8 [2]. Raksmey Kampuchea Guest House at the Durian roundabout provides fan or air-conditioned double rooms with en suite baths and free Wi-Fi starting from US$10 [2]. Paris Guesthouse operates a multi-storey hotel at the corner of Old Market Street, while riverfront options include Nature Bungalow and Pepe 7 the Viking Guest house, which has US$4 dorm beds [2]. The riverside also features the Rikitikitavi Hotel, located at the departure point for the Crab Shuttle [1].",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1404
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1404,
+   "total_output_tokens": 143,
+   "total_thought_tokens": 5133,
+   "total_tokens": 6680,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1404
+  }
+ },
+ "7618df779a6853569b692b05adc12d70bba55761": {
+  "query": "ferry to koh sdach",
+  "chunk_ids": [
+   "koh_kong_18",
+   "koh_rong_03",
+   "koh_rong_04",
+   "sihanoukville_22",
+   "sihanoukville_19"
+  ],
+  "model": "gemini-3.8-flash",
+  "summary": "The retrieved passages do not answer this query.",
+  "usage": {
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1742
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1742,
+   "total_output_tokens": 9,
+   "total_thought_tokens": 3159,
+   "total_tokens": 4910,
+   "total_tool_use_tokens": 0,
+   "initial_input_tokens": 1742
+  }
  }
 }
