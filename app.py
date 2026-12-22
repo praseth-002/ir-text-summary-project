@@ -8,7 +8,7 @@ Tabs
   Compare retrievers   Boolean OR, TF-IDF and BM25 side by side on the same query
   Experiment results   evaluation/RESULTS.md (re-generate with: python -m evaluation.run_all)
 
-For the 22 test queries, chunks judged relevant in data/qrels.json are marked ✅ and P@k is shown.
+For the 22 test queries, chunks judged relevant in data/qrels.json are labelled "relevant" and P@k is shown.
 """
 import html
 import json
@@ -33,7 +33,7 @@ SUMMARIZER_LABELS = {"extractive": "Extractive (query-focused, MMR)",
                      "rag": "RAG (Gemini, cites sources)"}
 WORD = re.compile(r"[A-Za-z0-9]+")
 
-st.set_page_config(page_title="Cambodia Travel Search", page_icon="🔎", layout="wide")
+st.set_page_config(page_title="Cambodia Travel Search", layout="wide")
 
 
 @st.cache_data
@@ -102,7 +102,7 @@ def show_summary(query, chunks, summarizer):
 
 def show_chunks(query, chunks, rel, stop, stem, compact=False):
     for c in chunks:
-        mark = "" if rel is None else ("✅ " if c["id"] in rel else "▫️ ")
+        mark = "relevant · " if rel is not None and c["id"] in rel else ""
         score = "" if c["score"] == 1.0 and compact else f" · score {c['score']}"
         label = f"{mark}[{c['rank']}] {c['title']} – {c['section']}{score}"
         with st.expander(label, expanded=False):
@@ -135,14 +135,16 @@ with st.sidebar:
     st.subheader("Preprocessing")
     stop = st.checkbox("Remove stop words", True)
     stem = st.checkbox("Porter stemming", True)
-    st.subheader("BM25 parameters")
-    k1 = st.slider("k1 (term-frequency saturation)", 1.2, 2.0, 1.5, 0.1)
-    b = st.select_slider("b (length normalisation)", [0.0, 0.25, 0.5, 0.75, 1.0], 0.75)
+    k1, b = 1.5, 0.75                    # BM25 defaults, also used by the Compare tab
+    if method == "bm25":
+        st.subheader("BM25 parameters")
+        k1 = st.slider("k1 (term-frequency saturation)", 1.2, 2.0, k1, 0.1)
+        b = st.select_slider("b (length normalisation)", [0.0, 0.25, 0.5, 0.75, 1.0], b)
     st.caption(f"Collection: {len(load_corpus())} Wikivoyage chunks · {len(qrels)} labelled test "
                "queries")
 
 # ---------------------------------------------------------------- query box
-st.title("🔎 Cambodia travel: search and summarize")
+st.title("Cambodia travel: search and summarize")
 st.write("Type a travel question. The engine retrieves the best-matching passages and writes a "
          "short summary that cites them, so you can check every claim against its source.")
 
@@ -157,7 +159,7 @@ with c1:
 query = query.strip()
 rel = qrels.get(query)
 if rel is not None:
-    st.caption(f"This is a labelled test query: {len(rel)} chunks are judged relevant. ✅ marks them.")
+    st.caption(f"This is a labelled test query: {len(rel)} chunks are judged relevant and labelled \"relevant\" below.")
 
 tab1, tab2, tab3 = st.tabs(["Search & summarize", "Compare retrievers", "Experiment results"])
 

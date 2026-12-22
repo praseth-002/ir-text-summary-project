@@ -41,5 +41,5 @@ The ROUGE implementation was checked against Google's `rouge-score` package (`us
 - **Search & summarize.** You choose a retriever, k, a summarizer, the preprocessing switches and the BM25 k1/b. The page shows the summary with `[n]` citations and linked sources, then every retrieved chunk with the query terms highlighted. Showing the source chunks next to the summary is the mitigation the proposal's risk plan promised for unreliable summaries.
 - **Compare retrievers.** Boolean OR, TF-IDF and BM25 run side by side on the same query, optionally each with its own summary.
 - **Experiment results.** Displays `RESULTS.md`.
-- For the 22 labelled test queries, relevant chunks are marked ✅ and P@k and recall@k are shown, so the app works as a failure-analysis tool too. Try *automobile transport between cities*.
+- For the 22 labelled test queries, relevant chunks are labelled "relevant" and P@k and recall@k are shown, so the app works as a failure-analysis tool too. Try *automobile transport between cities*.
 - If no Gemini key is set, the RAG option still shows cached summaries and explains what's missing for the rest.
